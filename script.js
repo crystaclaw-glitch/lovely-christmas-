@@ -28,7 +28,7 @@ function cd(){const n=new Date(),y=n.getFullYear();if(n.getMonth()==11&&n.getDat
  let s=Math.floor((t-n)/1000);const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);
  return`<div class="cd">${d} hari ${h} jam<br>${m} menit ${s%60} detik<br><small>${l}</small></div>`}
 function open_(k){clearInterval(tm);let h;
- if(k=='nut')h=`<div class="em">💌</div><h2>surat dari pak Nutcracker</h2><p><b>your mini guardian</b></p><p>bodyguard kicil ini akan selalu satu langkah dibelakang kakak, menjaga kakak dari hal hal dan orang orang jahat nyang mau mendekati kakak, psstt.. sebenulna bodyguard ini adalah adek :P</p>`;
+ if(k=='nut')h=`<div class="em">💌</div><h2>your mini guardian</h2><p>bodyguard kicil ini akan selalu satu langkah dibelakang kakak, menjaga kakak dari hal hal dan orang orang jahat nyang mau mendekati kakak, psstt.. sebenulna bodyguard ini adalah adek :P</p>`;
  else if(k=='clock'){h=`<div class="em">⏰</div><h2>Tinggal berapa lama?</h2><div id="cdv">${cd()}</div>`;tm=setInterval(()=>{$('#cdv').innerHTML=cd()},1000)}
  else if(k=='mush')h=`<div class="em">🍄</div><h2>grow everywhere.. happiness</h2><p>adek mendoakan supaya semoga kebahagiaan selalu tumbuh di tiap langkah hidup kakak, bahkaan ditempat nyang nda pernah kakak sangka</p><p id="doa"></p><button class="again" onclick="$('#doa').textContent=DOA[Math.floor(Math.random()*DOA.length)]">doa lain</button>`;
  else h=`<div class="em">${T[k][0]}</div><h2>${T[k][1]}</h2><p>${T[k][2]}</p>`;
